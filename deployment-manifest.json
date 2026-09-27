@@ -9,23 +9,23 @@
     },
     {
       "path": "audio-volumes.json",
-      "bytes": 38881,
-      "sha256": "0b010aab8cf1ca0cc9e15f35b5880e36681214ab3abaac9a2f649a404a089a92"
+      "bytes": 39225,
+      "sha256": "200392cfa541e15289f7fd4fec850ed76618b6458a9fda47c93b1b3cb9eaef84"
     },
     {
       "path": "batches.json",
-      "bytes": 12925,
-      "sha256": "af0f3ffee100df201beed37fda6781a3c1f22907608981fec5ff23e46f85ab1b"
+      "bytes": 13201,
+      "sha256": "9d79670909505c270a67d8980629bfb90500634ff4930ce15a2da86ceb9c3255"
     },
     {
       "path": "catalogue.json",
-      "bytes": 536728,
-      "sha256": "5223ee5c89f3d6b911ecbef28ffc7102bf51d93a9aade043706dd7d86c8e742d"
+      "bytes": 539176,
+      "sha256": "0221743c9d1501417eccda1b1043693bebf60ce883bed6ee88d9e1a3f0d6071f"
     },
     {
       "path": "CREDITS.md",
-      "bytes": 69080,
-      "sha256": "f035597b8d4059ebf5f5cc04ed3ff7b121a321a98b9d61874caf9e9365caaf43"
+      "bytes": 69401,
+      "sha256": "d86a20541fb75cd758cf5dcd4abb1804b4484e8d3e1abdb317d12cd72733e74a"
     },
     {
       "path": "external-deliveries.json",
